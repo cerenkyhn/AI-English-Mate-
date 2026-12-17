@@ -23,13 +23,14 @@ Nihai teslimden önce aşağıdakiler kontrol edilmelidir:
 - Testlerde belirsiz veya birden fazla doğru cevabı olabilecek sorular hazırlayabilir.
 - Ürettiği bilgilerin doğruluğunu kendiliğinden garanti etmez.
 
-## 5. Kişisel değerlendirme
-Bu alan, çalışma tamamlandıktan sonra öğrencinin kendi deneyimine göre yazılacaktır:
-- En yararlı bulduğum özellik:
-- Karşılaştığım sorun:
-- Prompt geliştirmenin çıktıya etkisi:
-- İki araç arasında gözlemlediğim fark:
-- Bir sonraki çalışmada yapacağım iyileştirme:
+## 5. Kişisel Değerlendirme
 
-## 6. Genel sonuç
-Projenin nihai değerlendirmesi, ChatGPT ve Gemini'nin gerçek çıktıları karşılaştırılıp doğrulama tamamlandıktan sonra yazılacaktır. Bu aşamadan önce araçlardan biri daha başarılı ilan edilmeyecektir.
+- **En yararlı bulduğum özellik:** Yapay zekânın kısa sürede İngilizce kelime, dil bilgisi ve test materyalleri oluşturabilmesi.
+- **Karşılaştığım sorun:** Bazı içeriklerin düzenlenmesi ve seviyeye uygunluğunun kontrol edilmesi gerekti.
+- **Prompt geliştirmenin çıktıya etkisi:** Açık ve ayrıntılı prompt kullanmak daha düzenli ve kapsamlı sonuçlar alınmasını sağladı.
+- **İki araç arasında gözlemlediğim fark:** ChatGPT daha kısa ve doğrudan içerikler oluştururken Gemini daha ayrıntılı açıklamalar ve örnekler sundu.
+- **Bir sonraki çalışmada yapacağım iyileştirme:** Görsel materyaller, daha fazla alıştırma ve etkileşimli testler ekleyeceğim.
+
+## 6. Genel Sonuç
+
+Bu proje kapsamında ChatGPT ve Gemini kullanılarak A1-A2 seviyesinde İngilizce öğrenme materyalleri oluşturulmuştur. İki aracın da eğitim materyali hazırlamada faydalı olduğu görülmüştür. Yapay zekâ araçlarının doğru promptlarla kullanılması, öğrenme materyali hazırlama sürecini kolaylaştırmaktadır. Ancak oluşturulan içeriklerin doğruluğu mutlaka kontrol edilmelidir.
