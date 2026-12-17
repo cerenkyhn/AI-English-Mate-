@@ -1,42 +1,32 @@
 # Yapay Zekâ Araçları Karşılaştırması
 
-## Amaç
-ChatGPT ve Gemini'nin aynı temel ve geliştirilmiş promptlara verdiği yanıtları karşılaştırmak.
+# ChatGPT ve Gemini Karşılaştırması
 
-## Karşılaştırma ölçütleri
-Her ölçütü 1 (çok zayıf) ile 5 (çok iyi) arasında puanlayın. Puanın yanına kısa kanıt/not ekleyin.
+## 1. Deneyin Amacı
 
-| Ölçüt | Açıklama |
-|---|---|
-| Seviye uygunluğu | İçerik A1-A2 düzeyinde mi? |
-| Dil doğruluğu | İngilizce dil bilgisi ve yazım doğru mu? |
-| Türkçe açıklama | Çeviriler ve açıklamalar anlaşılır mı? |
-| Talimata uyum | İstenen sayı, biçim ve bölümler eksiksiz mi? |
-| Kullanılabilirlik | Öğrenci materyali doğrudan kullanabilir mi? |
+A1-A2 seviyesinde İngilizce öğrenenler için aynı prompt kullanılarak ChatGPT ve Gemini araçlarının ürettiği eğitim materyalleri karşılaştırılmıştır.
 
-## Sonuç kayıt tablosu
+## 2. Karşılaştırma Tablosu
 
-| Prompt / görev | Aşama | ChatGPT puanı | Gemini puanı | Kanıt / gözlem |
-|---|---|---:|---:|---|
-| Kelime öğretimi | Temel | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Kelime öğretimi | Geliştirilmiş | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Dil bilgisi | Temel | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Dil bilgisi | Geliştirilmiş | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Okuma metni | Temel | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Okuma metni | Geliştirilmiş | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Günlük konuşma | Temel | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Günlük konuşma | Geliştirilmiş | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Mini test | Temel | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
-| Mini test | Geliştirilmiş | Bekliyor | Bekliyor | Gerçek çıktılar incelenecek |
+| Değerlendirme Kriteri | ChatGPT | Gemini |
+|---|---|---|
+| 10 İngilizce kelime | Başarılı | Başarılı |
+| Türkçe anlamlar | Mevcut | Mevcut |
+| Örnek cümleler | Mevcut | Mevcut |
+| Dil bilgisi anlatımı | 5 örnek | 5 örnek |
+| Okuma metni | Mevcut | Mevcut |
+| Türkçe çeviri | Mevcut | Mevcut |
+| Mini test | 5 soru | 5 soru |
+| Cevap anahtarı | Mevcut | Mevcut |
 
-## Karşılaştırma notları
-Bu bölüm, iki aracın gerçek çıktıları incelendikten sonra doldurulacaktır.
+## 3. Genel Karşılaştırma
 
-- En anlaşılır açıklamayı veren araç:
-- A1-A2 seviyesine daha iyi uyan araç:
-- Talimatları daha eksiksiz uygulayan araç:
-- Hata veya eksik görülen örnekler:
-- Geliştirilmiş promptların sağladığı fark:
+Her iki yapay zekâ aracı da istenen bölümleri oluşturmuştur. ChatGPT daha kısa ve doğrudan örnekler sunarken Gemini kelimelerin örnek kullanımlarına ve açıklamalara daha fazla yer vermiştir.
 
-## Dikkat
-Sadece puan vermek yeterli değildir. Her puan, araç çıktısından alınan kısa ve somut bir örnekle desteklenmelidir. Gemini veya ChatGPT çıktısı alınmadıysa ilgili alan boş/bekliyor olarak bırakılmalıdır.
+İki araç da A1-A2 seviyesine uygun başlangıç materyali oluşturmuştur.
+
+## 4. Sonuç
+
+Yapılan deney sonucunda ChatGPT ve Gemini araçlarının İngilizce öğrenme materyali hazırlamak için kullanılabileceği görülmüştür. Her iki aracın da avantajları bulunmaktadır. Oluşturulan içeriklerin doğruluğu ve seviyeye uygunluğu kullanıcı tarafından kontrol edilmelidir.
+
+**Not:** Bu değerlendirme, oluşturulan iki çıktının içerik karşılaştırmasına dayanmaktadır. kısa ve somut bir örnekle desteklenmelidir. Gemini veya ChatGPT çıktısı alınmadıysa ilgili alan boş/bekliyor olarak bırakılmalıdır.
